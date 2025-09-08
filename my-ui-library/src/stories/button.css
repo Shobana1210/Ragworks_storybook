@@ -1,0 +1,47 @@
+/* Button.stories.css */
+
+/* Storybook preview container tweaks */
+.sb-show-main {
+  background-color: #f9fafb; /* subtle light gray background */
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Add spacing between Bootstrap examples */
+.btn-group,
+.d-flex {
+  margin-top: 1rem;
+}
+
+/* Add consistent shadow to all buttons */
+.btn {
+  border-radius: 8px !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  /* Purple background with white text */
+  background-color: #6a0dad !important; /* purple */
+  color: #ffffff !important; /* white text */
+  border: none !important;
+}
+
+/* Hover effect */
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  opacity: 0.9;
+}
+
+/* Disabled button look */
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Spinner alignment tweaks */
+.spinner-border,
+.spinner-grow {
+  margin-right: 6px;
+  vertical-align: middle;
+}

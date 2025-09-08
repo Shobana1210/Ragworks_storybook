@@ -1,0 +1,60 @@
+/* Container styling */
+form {
+  max-width: 400px; /* limits form width */
+  margin: 40px auto; /* centers the form horizontally */
+  padding: 30px;
+  background-color: #f8f9fa; /* light gray background */
+  border-radius: 10px; /* rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Labels */
+form label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+  color: #1E3A8A; /* matching your study tool primary color */
+}
+
+/* Inputs */
+form input.form-control {
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  padding: 10px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+form input.form-control:focus {
+  border-color: #2563EB; /* highlight color on focus */
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+  outline: none;
+}
+
+/* Checkbox */
+form .form-check-label {
+  color: #374151; /* dark gray text for checkboxes */
+  font-size: 14px;
+}
+
+/* Button */
+form button.btn-primary {
+  background-color: #1E3A8A;
+  border-color: #1E3A8A;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-weight: 600;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+form button.btn-primary:hover {
+  background-color: #2563EB;
+  border-color: #2563EB;
+}
+
+/* Small text under email */
+form small.form-text {
+  color: #6B7280; /* medium gray */
+  font-size: 12px;
+}

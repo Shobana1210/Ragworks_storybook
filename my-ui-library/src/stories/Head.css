@@ -1,0 +1,235 @@
+/* -------------------------------
+   Base Styles
+-------------------------------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+/* Light & Dark Themes */
+.header.light {
+  background: #fff;
+  color: #000;
+}
+
+.header.dark {
+  background: #000;
+  color: #fff;
+}
+
+/* Logo */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-links li a:hover {
+  color: #007bff;
+}
+
+/* Right Section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 20px;
+  padding: 4px 8px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 4px 8px;
+  background: transparent;
+  color: inherit;
+}
+
+.search-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: inherit;
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* -------------------------------
+   Auth Buttons
+-------------------------------- */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+}
+
+.btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.login {
+  background: #007bff;
+  color: #fff;
+}
+
+.btn.signup {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn.logout {
+  background: #dc3545;
+  color: #fff;
+}
+
+/* -------------------------------
+   Responsive Styles
+-------------------------------- */
+
+/* Tablets & Mobiles */
+@media (max-width: 768px) {
+  .navbar {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    background: inherit;
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .navbar.open {
+    display: flex;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .navbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .hamburger {
+    display: block;
+    margin-left: auto;
+  }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .search-box input {
+    width: 80px;
+  }
+}
+/* --------------------------------
+   Logo Section
+-------------------------------- */
+/* -------------------------------
+   Auth Buttons
+-------------------------------- */
+/* -------------------------------
+   Auth Buttons
+-------------------------------- */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: black !important; /* Force black background */
+  color: white !important;            /* Force white text */
+}
+
+/* Specific buttons (all inherit black bg + white text) */
+.btn.login {
+  background-color: black !important;
+}
+
+.btn.signup {
+  background-color: black !important;
+}
+
+.btn.logout {
+  background-color: black !important;
+}

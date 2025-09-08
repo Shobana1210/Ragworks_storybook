@@ -1,0 +1,102 @@
+.responsive-img {
+  width: auto;     /* reduce width from 100% to 80% */
+  height: auto;
+  max-width : 298px;
+  max-height: 180px;  /* fixed height */
+  object-fit: cover !important;
+  display: block;
+  /* centers the image */
+}
+.responsive{
+  width: auto;     /* reduce width from 100% to 80% */
+  height: auto;
+  max-width : 298px;
+  max-height: 180px;  /* fixed height */
+  object-fit: cover !important;
+  display: block;
+ /* centers the image */
+}
+.img{
+  width: auto;     /* reduce width from 100% to 80% */
+  height: auto;
+  max-width : 298px;
+  max-height: 200px;  /* fixed height */
+  object-fit: cover !important;
+  display: block;
+ /* centers the image */
+}
+/* Card Group Container */
+.card-group {
+  display: flex;
+  flex-wrap: wrap; /* allow cards to wrap on smaller screens */
+  gap: 20px; /* spacing between cards */
+  justify-content: center; /* center the cards */
+  margin: 20px 0;
+}
+
+/* Individual Card */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  flex: 1 1 300px; /* responsive width: min 300px */
+  max-width: 320px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Image */
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card Body */
+.card-body {
+  padding: 15px;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1E3A8A; /* Primary study tool color */
+}
+
+/* Card Text */
+.card-text {
+  font-size: 0.9rem;
+  color: #4B5563; /* gray text */
+  line-height: 1.4;
+}
+
+/* Responsive Images */
+.responsive, .img, .responsive-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+/* Optional: make cards full width on small screens */
+@media (max-width: 768px) {
+  .card-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+}
