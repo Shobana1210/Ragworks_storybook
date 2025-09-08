@@ -13,7 +13,7 @@ Currently, two official plugins are available:
 
 The following flowchart explains the complete process of setting up and managing the Storybook environment for this project:
 
-![Project Flowchart](./flowchart.png)
+![Project Flowchart](./public/flowchart.png)
 
 **Description:**  
 1. Initialize Storybook with React, TypeScript, and Vite.  
@@ -30,7 +30,7 @@ The following flowchart explains the complete process of setting up and managing
 
 Below is the published Storybook UI showing the available components and their stories:
 
-![Storybook Output](./output.png)
+![Storybook Output](./public/output.png)
 
 **Description:**  
 - **Button** → 6 stories  
