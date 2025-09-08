@@ -12,7 +12,8 @@
     "test": "jest",
     "build-storybook": "storybook build",
     "test:watch": "jest --watch",
-    "coverage": "jest --coverage"
+    "coverage": "jest --coverage",
+    "chromatic": "npx chromatic --project-token=chpt_1ae9032aeb2af27"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
